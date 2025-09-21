@@ -3,7 +3,7 @@ import { FaStarOfLife } from "react-icons/fa";
 
 const Navbar = ({ showNav, navMenuController }) => {
     return (
-        <header className='header w-full sticky top-0 left-0 py-2 px-[3vw] flex justify-between items-center z-[999] bg-transparent'>
+        <header className='header w-full sticky top-0 left-0 py-2 px-[3vw] flex justify-between items-center z-[999] bg-[#ffffffea] backdrop-blur-lg'>
             <div className="logo text-[4.5vw] flex items-center gap-0.5"><FaStarOfLife className='text-indigo-400 text-[4vw]' /> <span className='font-bold uppercase tracking-tighter'>Starx</span></div>
 
             <div className="nav-container">

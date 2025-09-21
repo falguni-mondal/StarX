@@ -2,11 +2,11 @@ import React from 'react'
 import Hero from '../components/home/hero/Hero'
 import ProductSection from '../components/home/product/ProductSection'
 
-const Homepage = () => {
+const Homepage = ({data}) => {
   return (
     <div className='w-full' id='homepage'>
       <Hero />
-      <ProductSection />
+      <ProductSection data={data}/>
     </div>
   )
 }

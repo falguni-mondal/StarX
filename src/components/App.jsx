@@ -14,7 +14,7 @@ const App = () => {
       id: "01",
       title:"Nike Vomero Plus",
       price: 499.00,
-      offer: 29,
+      offer: 50,
       reviews:{
         number: 24,
         rating: 5
@@ -23,12 +23,13 @@ const App = () => {
       brand: "nike",
       hotDeal: true,
       colour: "orange",
+      category: "shoes",
     },
     {
       id: "02",
       title:"Supernova Ease Shoes",
-      price: 499.00,
-      offer: 29,
+      price: 199.00,
+      offer: 50,
       reviews:{
         number: 24,
         rating: 4
@@ -37,12 +38,13 @@ const App = () => {
       brand: "adidas",
       colour: "black",
       hotDeal: false,
+      category: "shoes",
     },
     {
       id: "03",
       title:"Velocity NITRO 4",
-      price: 499.00,
-      offer: 29,
+      price: 349.00,
+      offer: 50,
       reviews:{
         number: 24,
         rating: 5
@@ -51,12 +53,13 @@ const App = () => {
       brand: "puma",
       colour: "blue",
       hotDeal: true,
+      category: "shoes",
     },
     {
       id: "04",
       title:"Reebok Zignition",
-      price: 499.00,
-      offer: 29,
+      price: 219.00,
+      offer: 50,
       reviews:{
         number: 24,
         rating: 5
@@ -65,12 +68,13 @@ const App = () => {
       brand: "reebok",
       colour: "blue",
       hotDeal: true,
+      category: "shoes",
     },
     {
       id: "05",
-      title:"Fresh Foam X",
+      title:"Fresh Foam XD",
       price: 499.00,
-      offer: 29,
+      offer: 50,
       reviews:{
         number: 24,
         rating: 4
@@ -79,12 +83,13 @@ const App = () => {
       brand: "new balance",
       colour: "black",
       hotDeal: false,
+      category: "shoes",
     },
     {
       id: "06",
       title:"Nike Pegasus Premium",
-      price: 499.00,
-      offer: 29,
+      price: 149.00,
+      offer: 50,
       reviews:{
         number: 24,
         rating: 4
@@ -93,12 +98,13 @@ const App = () => {
       brand: "nike",
       colour: "black",
       hotDeal: false,
+      category: "shoes",
     },
     {
       id: "07",
       title:"Galaxis Pro",
-      price: 499.00,
-      offer: 29,
+      price: 149.00,
+      offer: 50,
       reviews:{
         number: 24,
         rating: 5
@@ -107,12 +113,13 @@ const App = () => {
       brand: "puma",
       colour: "grey",
       hotDeal: true,
+      category: "shoes",
     },
     {
       id: "08",
       title:"Fresh Foam X",
-      price: 499.00,
-      offer: 29,
+      price: 229.00,
+      offer: 50,
       reviews:{
         number: 24,
         rating: 4
@@ -121,12 +128,13 @@ const App = () => {
       brand: "new balance",
       colour: "green",
       hotDeal: false,
+      category: "shoes",
     },
     {
       id: "09",
-      title:"Galaxy 6 Shoes",
-      price: 499.00,
-      offer: 29,
+      title:"Galaxy 6 Pro",
+      price: 149.00,
+      offer: 50,
       reviews:{
         number: 24,
         rating: 5
@@ -135,12 +143,13 @@ const App = () => {
       hotDeal: true,
       colour: "blue",
       brand: "adidas",
+      category: "shoes",
     },
     {
       id: "10",
       title:"Hydrolite Aeron",
-      price: 499.00,
-      offer: 29,
+      price: 299.00,
+      offer: 50,
       reviews:{
         number: 24,
         rating: 5
@@ -149,12 +158,13 @@ const App = () => {
       hotDeal: false,
       colour: "white",
       brand: "reebok",
+      category: "shoes",
     },
     {
       id: "11",
       title:"Hyperglide X",
-      price: 499.00,
-      offer: 29,
+      price: 299.00,
+      offer: 50,
       reviews:{
         number: 24,
         rating: 4
@@ -162,13 +172,14 @@ const App = () => {
       image: "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_600,h_600/global/311813/03/sv01/fnd/IND/fmt/png/Hyperglide-X-FusionLite-Everyday-Running-Shoes",
       brand: "puma",
       hotDeal: true,
-      colour: "grey"
+      colour: "grey",
+      category: "shoes",
     },
     {
       id: "12",
       title:"Galaxy 7 Running Shoes",
-      price: 499.00,
-      offer: 29,
+      price: 465.00,
+      offer: 50,
       reviews:{
         number: 24,
         rating: 4
@@ -176,13 +187,14 @@ const App = () => {
       image: "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/92b3937bc7b742fca14a14d5f5c9c600_9366/Galaxy_7_Running_Shoes_White_JI4598_01_00_standard.jpg",
       brand: "adidas",
       hotDeal: true,
-      colour: "white"
+      colour: "white",
+      category: "shoes",
     },
     {
       id: "13",
-      title:"Fresh Foam X",
-      price: 499.00,
-      offer: 29,
+      title:"Fresh Foam XT",
+      price: 449.00,
+      offer: 50,
       reviews:{
         number: 24,
         rating: 4
@@ -191,12 +203,13 @@ const App = () => {
       brand: "new balance",
       colour: "white",
       hotDeal: true,
+      category: "shoes",
     },
     {
       id: "14",
       title:"Nike Structure 26",
-      price: 499.00,
-      offer: 29,
+      price: 430.00,
+      offer: 50,
       reviews:{
         number: 24,
         rating: 5
@@ -205,12 +218,13 @@ const App = () => {
       brand: "nike",
       colour: "white",
       hotDeal: false,
+      category: "shoes",
     },
     {
       id: "15",
       title:"Z Blaze Lite",
       price: 499.00,
-      offer: 29,
+      offer: 50,
       reviews:{
         number: 24,
         rating: 5
@@ -219,12 +233,13 @@ const App = () => {
       brand: "reebok",
       colour: "grey",
       hotDeal: true,
+      category: "shoes",
     },
     {
       id: "16",
       title:"Flyer Runner",
       price: 499.00,
-      offer: 29,
+      offer: 50,
       reviews:{
         number: 24,
         rating: 5
@@ -233,12 +248,13 @@ const App = () => {
       brand: "puma",
       colour: "white",
       hotDeal: false,
+      category: "shoes",
     },
     {
       id: "17",
       title:"Galaxy 6 Shoes",
-      price: 499.00,
-      offer: 29,
+      price: 369.00,
+      offer: 50,
       reviews:{
         number: 24,
         rating: 5
@@ -247,12 +263,13 @@ const App = () => {
       brand: "adidas",
       colour: "grey",
       hotDeal: true,
+      category: "shoes",
     },
     {
       id: "18",
       title:"Converse Weapon Suede",
-      price: 499.00,
-      offer: 29,
+      price: 480.00,
+      offer: 50,
       reviews:{
         number: 24,
         rating: 4
@@ -261,12 +278,13 @@ const App = () => {
       brand: "converse",
       colour: "white",
       hotDeal: true,
+      category: "shoes",
     },
     {
       id: "19",
       title:"4DFWD 4 Running Shoes",
-      price: 499.00,
-      offer: 29,
+      price: 399.00,
+      offer: 50,
       reviews:{
         number: 24,
         rating: 5
@@ -275,12 +293,13 @@ const App = () => {
       brand: "adidas",
       colour: "green",
       hotDeal: false,
+      category: "shoes",
     },
     {
       id: "20",
       title:"Run Star Trainer",
-      price: 499.00,
-      offer: 29,
+      price: 449.00,
+      offer: 50,
       reviews:{
         number: 24,
         rating: 5
@@ -289,12 +308,13 @@ const App = () => {
       brand: "converse",
       colour: "orange",
       hotDeal: true,
+      category: "shoes",
     },
     {
       id: "21",
       title:"Nike Revolution 8",
-      price: 499.00,
-      offer: 29,
+      price: 489.00,
+      offer: 50,
       reviews:{
         number: 24,
         rating: 4
@@ -303,12 +323,13 @@ const App = () => {
       brand: "nike",
       hotDeal: true,
       colour: "green",
+      category: "shoes",
     },
     {
       id: "22",
       title:"Pro Blaze V2",
-      price: 499.00,
-      offer: 29,
+      price: 429.00,
+      offer: 50,
       reviews:{
         number: 24,
         rating: 4
@@ -317,12 +338,13 @@ const App = () => {
       brand: "converse",
       colour: "black",
       hotDeal: false,
+      category: "shoes",
     },
     {
       id: "23",
       title:"Fresh Foam",
       price: 499.00,
-      offer: 29,
+      offer: 50,
       reviews:{
         number: 24,
         rating: 4
@@ -331,12 +353,13 @@ const App = () => {
       brand: "new balance",
       colour: "blue",
       hotDeal: true,
+      category: "shoes",
     },
     {
       id: "24",
       title:"MAXFOAM Swift Pro",
-      price: 499.00,
-      offer: 29,
+      price: 349.00,
+      offer: 50,
       reviews:{
         number: 24,
         rating: 4
@@ -345,6 +368,7 @@ const App = () => {
       brand: "reebok",
       colour: "green",
       hotDeal: true,
+      category: "shoes",
     },
   ]
 
@@ -355,7 +379,7 @@ const App = () => {
       <Navbar showNav={showNav} navMenuController={navMenuController} />
       <Navmenu showNav={showNav} navMenuController={navMenuController}/>
       <main className='w-full'>
-        <Homepage />
+        <Homepage  data={data}/>
       </main>
     </div>
   )
